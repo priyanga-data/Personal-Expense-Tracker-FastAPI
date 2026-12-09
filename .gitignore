@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+# Python virtual environment
+api/venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# SQLite database
+api/expenses.db
