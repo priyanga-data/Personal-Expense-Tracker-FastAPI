@@ -97,6 +97,12 @@ Open another terminal from the project root:
 ```bash
 streamlit run "Personal-Expense-Tracker/app.py"
 ```
+## 🚀 Live Demo
+
+Try the application here:
+
+[**Personal Expense Tracker – Live Application**](https://personal-expense-tracker-fastapi-ktg35p6admvzurstrxoney.streamlit.app/)
+
 
 ## Learning Outcomes
 
