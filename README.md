@@ -125,7 +125,7 @@ Try the application here:
 
 The backend API is built using FastAPI. Swagger UI allows users to explore and test the available API endpoints.
 
-![FastAPI Swagger UI](Swagger UI.png)
+![FastAPI Swagger UI](<Swagger UI.png>)
 
 **API Documentation:** [Explore FastAPI Swagger UI](https://personal-expense-tracker-fastapi.onrender.com/docs)
 
