@@ -130,6 +130,7 @@ The backend API is built using FastAPI. Swagger UI allows users to explore and t
 **API Documentation:** [Explore FastAPI Swagger UI](https://personal-expense-tracker-fastapi.onrender.com/docs)
 
 
+
 ## Learning Outcomes
 
 - Understanding REST API development using FastAPI.
@@ -141,5 +142,4 @@ The backend API is built using FastAPI. Swagger UI allows users to explore and t
 ## Author
 
 **Priyanga S**
-
 B.Tech – Information Technology
