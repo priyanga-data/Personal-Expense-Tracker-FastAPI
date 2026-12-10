@@ -142,4 +142,5 @@ The backend API is built using FastAPI. Swagger UI allows users to explore and t
 ## Author
 
 **Priyanga S**
+
 B.Tech – Information Technology
