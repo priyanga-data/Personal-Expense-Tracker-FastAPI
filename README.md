@@ -121,6 +121,15 @@ Try the application here:
 [**Personal Expense Tracker – Live Application**](https://personal-expense-tracker-fastapi-ktg35p6admvzurstrxoney.streamlit.app/)
 
 
+## 🔌 FastAPI – Swagger UI
+
+The backend API is built using FastAPI. Swagger UI allows users to explore and test the available API endpoints.
+
+![FastAPI Swagger UI](screenshots/swagger-ui.png)
+
+**API Documentation:** [Explore FastAPI Swagger UI](https://personal-expense-tracker-fastapi.onrender.com/docs)
+
+
 ## Learning Outcomes
 
 - Understanding REST API development using FastAPI.
