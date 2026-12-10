@@ -96,9 +96,9 @@ Open another terminal from the project root:
 
 ```bash
 streamlit run "Personal-Expense-Tracker/app.py"
+```
 
-
-## 6.📸 Application Screenshot
+### 6.📸 Application Screenshot
 
 ![Personal Expense Tracker Dashboard]
 ### 1. Dashboard
@@ -114,7 +114,6 @@ streamlit run "Personal-Expense-Tracker/app.py"
 ![Budget Management](budget_management.png)
 
 
-```
 ## 🚀 Live Demo
 
 Try the application here:
